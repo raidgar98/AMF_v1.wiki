@@ -1,0 +1,1 @@
+Dodałem prostą klase tworzącą mape szumu - grzegorz stich
