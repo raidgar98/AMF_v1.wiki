@@ -1,1 +1,1 @@
-Dodałem prostą klase tworzącą mape szumu - grzegorz stich
+Dodałem prostą klase tworzącą mape szumu: po qImage, pixel po pixelu oraz po 2Dtab R,G,B- grzegorz stich
