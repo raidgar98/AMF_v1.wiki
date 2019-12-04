@@ -1,0 +1,33 @@
+<h1>Brief</h1>
+
+This class is responsible for storing Image data, which is gathered from QImage class
+
+<h1>Support structers conception</h1>
+<article>
+<ul>
+<li>
+<h3>pixel [pixel_representation]</h3>
+This structure is <u>REFERENCE</u> to element in main array.
+New pixel structures can be created only in 3 ways:
+
+<ol type=A>
+<li>By using proper method / operator from Izimage (ex.<code>Izimage::operator()(const QPoint&)</code>)</li>
+<li>By using copy constructor of pixel structure</li>
+<li>By using move constructor of pixel structure</li>
+</ol>
+
+	There is two types of assign in this structure.
+	First, which assigns RGBA values by using <code>operator=(const pixel&)</code> or <code>operator=(const RGB)</code> operators (do nothing if pixel is not setted or null).
+	Second, assigns reference to another field in array inside Izimage class, whish can be made by using <code>operator()(const pixel&)</code> operator.
+</li>
+<li>
+<h3></h3>
+</li>
+<li>
+<h3></h3>
+</li>
+<li>
+<h3></h3>
+</li>
+</ul>
+</article>
