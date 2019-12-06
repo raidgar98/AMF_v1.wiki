@@ -20,12 +20,37 @@ This class is responsible for storing Image data, which is gathered from QImage 
 	<li>
 		<h3>px_square</h3>
 		This structure is simple two-dimension array that holds pixels.
-		It provides basic accessors, and 
+		It provides basic accessors, and simple methode(s in future) such as: average, which calculates RGB average of possesed pixel except null and invisible ones (A == 0)
 	</li>
 	<li>
-		<h3></h3>
+		<h3>coord</h3>
+		This structure is reimplementation of QPoint, but with higher position range. It's also provides all convertion required to treat it as QPoint
 	</li>
 	<li>
-		<h3></h3>
+		<h3>iterator</h3>
+		Standard iterator, to make iterating over all image faster and easier. It goeas from left top cornet, by every row to right bottom corner.
+	</li>
+</ul>
+<h1>Usefull methodes</h1>
+<ul>
+	<li>
+		<h3>Accessing pixels</h3>
+		To get single pixel it's really easy. Only thing you have to do is to use one of 6 avaiable methodes and operators. If you prefer methodes, use `Izimage::get`, if operators use `Izimage::operaotr()`. In both, there is overload for 3 diffrent params: coord, QPoint and (coord_num, coord_num).
+	</li>
+	<li>
+		<h3>Modyfying pixel</h3>
+		As it is written in `pixel` point, `pixel` structure is reference. So when you use `Izimage::get` or `Izimage::operator()`, you get accessor struct to modify orginal data. pixel has lot's of accessors. It's very good idea, to spend 3~4 minutes and read header file ;). All in all, after you get pixel, you can in same line edit this pixel. Editing any pixel object, always modify orginal content.
+	</li>
+	<li>
+		<h3>coordinates</h3>
+		If you have pixel, coord or just two values, there is no problem to convert to any of this. Izimage class provides 3 translate methodes, which allows to get any other representation of position.
+	</li>
+	<li>
+		<h3>Getting px_square</h3>
+		If you need neighborhood, just call `Izimage::get_px_square`, with pixel, as center.
+	</li>
+	<li>
+		<h3>Getting QImage</h3>
+		If work is over, and you need to get processed image, as user-friendly QImage, just call `Izimage::render`, which is param-output methode, do given QImage, will be overridden with data, actually stored in Izimage class.
 	</li>
 </ul>
