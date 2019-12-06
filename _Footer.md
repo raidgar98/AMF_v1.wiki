@@ -1,1 +1,1 @@
-Dodałem prostą klase tworzącą mape szumu: po qImage, pixel po pixelu oraz po 2Dtab R,G,B (nietestowane jeszcze)- grzegorz stich
+  Science Club "GetIT" Silesian University of Technology 2019
