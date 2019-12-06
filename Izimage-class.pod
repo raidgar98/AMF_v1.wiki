@@ -47,7 +47,7 @@ This class is responsible for storing Image data, which is gathered from QImage 
 	</li>
 	<li>
 		<h3>Getting px_square</h3>
-		If you need neighborhood, just call `Izimage::get_px_square`, with pixel, as center.
+		If you need neighborhood, just call <code>Izimage::get_px_square</code>, with pixel, as center.
 	</li>
 	<li>
 		<h3>Getting QImage</h3>
